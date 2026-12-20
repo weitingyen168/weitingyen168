@@ -30,7 +30,7 @@ I like questions I can answer with real data, and tools that keep running after 
 - **[churn-prediction](https://github.com/weitingyen168/churn-prediction)**: gradient-boosting churn model, 0.826 ROC AUC / 0.677 PR AUC vs a majority-class baseline. *(synthetic data)*
 - **[usage-pulse](https://github.com/weitingyen168/usage-pulse)**: stdlib-only CLI that audits a messy usage log and writes a weekly health report. *(synthetic data)*
 
-**Games:** [dino-surf](https://github.com/weitingyen168/dino-surf), a Godot 4 game where you steer the water, not the dino. I did the game design and code (AI-assisted); teammates did the art.
+**Games:** [dino-surf](https://github.com/weitingyen168/dino-surf) · [play](https://weitingyen168.itch.io/dino-surf), a Godot 4 jam game (Tri10Ware) where you steer the water, not the dino. I did the game design and code (AI-assisted); teammates did the art.
 
 ---
 
