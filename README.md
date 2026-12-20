@@ -2,21 +2,35 @@
 
 **Data Science student @ UC San Diego** · seeking internships in ML / data engineering.
 
-I build practical, production-minded systems around **LLMs, retrieval (RAG), evaluation, and data pipelines** — with tests, CI, and clear docs, not just notebooks.
+I like questions I can answer with real data, and tools that keep running after the demo: ML on real datasets, LLM retrieval and evaluation, and data pipelines with tests and CI.
 
 ---
 
 ## 🔧 Featured Projects
 
+**On real data**
+
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[churn-prediction](https://github.com/weitingyen168/churn-prediction)** | Supervised ML churn model: EDA notebook, scikit-learn pipeline, and honest evaluation (ROC/PR AUC vs baseline, feature importance) on a synthetic SaaS dataset. | Python · scikit-learn · pandas · matplotlib |
-| **[ab-test-analysis](https://github.com/weitingyen168/ab-test-analysis)** | End-to-end A/B test analysis: experiment design, SRM check, two-proportion z-test, confidence intervals, effect size, and power/MDE analysis. | Python · SciPy · pandas · statistics |
-| **[AI-eval](https://github.com/weitingyen168/AI-eval)** | RAG Q&A service with a built-in **evaluation harness** (LLM-as-judge faithfulness/relevance + hit_rate@k / MRR@k) and hybrid dense+BM25 retrieval fused with RRF. | Python · FastAPI · Chroma · Streamlit |
-| **[earthquake-elt](https://github.com/weitingyen168/earthquake-elt)** | End-to-end ELT pipeline: live USGS feeds → DuckDB → dbt (staging/marts) → orchestrated with Prefect, with data-quality tests and CI. | Python · dbt · DuckDB · Prefect |
-| **[rag-mcp-server](https://github.com/weitingyen168/rag-mcp-server)** | RAG document-search exposed as a **Model Context Protocol** server, with pluggable SQLite FTS5 / Chroma backends and incremental ingestion. | Python · MCP · SQLite FTS5 · Chroma |
-| **[llm-tool-agent](https://github.com/weitingyen168/llm-tool-agent)** | Provider-agnostic tool-using LLM agent with a **human-in-the-loop approval gate** separating read vs. side-effecting tools. | Python · OpenAI-compatible |
-| **[usage-pulse](https://github.com/weitingyen168/usage-pulse)** | Zero-dependency CLI that turns a messy product-usage CSV into a weekly health report: data-quality audit, session-weighted metrics, and change detection. | Python (stdlib only) |
+| **[top-lane-impact](https://github.com/weitingyen168/top-lane-impact)** · [site](https://weitingyen168.github.io/top-lane-impact/) | Does winning top lane matter less in pro League of Legends? 150k rows of 2022 match data: permutation tests, missingness analysis (MAR on league), a tuned logistic regression (62.2% → 64.8% accuracy from the top laner's 15-minute state alone), and a fairness check. | Python · pandas · scikit-learn · Plotly |
+| **[stock-dashboard](https://github.com/weitingyen168/stock-dashboard)** · [live](https://weitingyen168.github.io/stock-dashboard/) | A page I built for my family that rebuilds every weekday through GitHub Actions: prices, a year of quarterly results, and a next-week range with its own 50-week walk-forward track record, for US and Taiwan tech stocks. | Python · GitHub Actions · Pages · TWSE open data |
+
+**LLM systems**
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[AI-eval](https://github.com/weitingyen168/AI-eval)** | RAG Q&A service with an evaluation harness (hit_rate@k / MRR@k for retrieval, LLM-as-judge for faithfulness and relevance) and hybrid vector + BM25 retrieval fused with RRF. | Python · FastAPI · Chroma · Streamlit |
+| **[rag-mcp-server](https://github.com/weitingyen168/rag-mcp-server)** | Document search exposed as a Model Context Protocol tool, with SQLite FTS5 or Chroma backends and hash-based incremental ingestion. | Python · MCP · SQLite FTS5 · Chroma |
+| **[llm-tool-agent](https://github.com/weitingyen168/llm-tool-agent)** | Provider-agnostic tool-using agent where side-effecting tools need human approval before they run. | Python · OpenAI-compatible |
+
+**Data engineering and analytics**
+
+- **[earthquake-elt](https://github.com/weitingyen168/earthquake-elt)**: live USGS feeds → DuckDB → dbt staging/marts with data tests, orchestrated by Prefect. *(real data)*
+- **[ab-test-analysis](https://github.com/weitingyen168/ab-test-analysis)**: SRM check, two-proportion z-test, Welch's t-test, CIs and power, each formula tested against SciPy. *(synthetic data)*
+- **[churn-prediction](https://github.com/weitingyen168/churn-prediction)**: gradient-boosting churn model, 0.826 ROC AUC / 0.677 PR AUC vs a majority-class baseline. *(synthetic data)*
+- **[usage-pulse](https://github.com/weitingyen168/usage-pulse)**: stdlib-only CLI that audits a messy usage log and writes a weekly health report. *(synthetic data)*
+
+**Games:** [dino-surf](https://github.com/weitingyen168/dino-surf), a team-built Godot 4 game where you steer the water, not the dino.
 
 ---
 
