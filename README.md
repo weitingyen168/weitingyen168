@@ -2,7 +2,7 @@
 
 **Data Science student @ UC San Diego, Marketing minor** · aiming for developer relations · looking for Summer 2027 internships in DevRel, ML, or data
 
-I build AI and data tools, then explain how they work in plain language. In Summer 2026 I interned on AI integration, building RAG search over a codebase, a bot that works with Jira, Confluence and GitHub, and a Microsoft Teams bot that answers questions about project specs.
+I build AI and data tools, then explain how they work in plain language. In Summer 2026 I interned on AI integration, building RAG search with a Chroma vector database, an MCP-based bot that reads and writes to Jira, Confluence and GitHub, and a chat bot inside Microsoft Teams.
 
 I speak English and Mandarin.
 
